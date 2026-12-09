@@ -6,7 +6,7 @@
 /*   By: ajose-al <ajose-al@student.42lisboa.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/20 19:47:41 by ajose-al          #+#    #+#             */
-/*   Updated: 2026/11/28 00:26:33 by ajose-al         ###   ########.fr       */
+/*   Updated: 2026/12/09 01:06:51 by ajose-al         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ char	*ft_strnjoinfree(char const *s1, char const *s2, size_t s1l, size_t s2l)
 
 	if (!s2)
 		return (NULL);
-	join = malloc(s1l + s2l + 1 * sizeof(char));
+	join = malloc((s1l + s2l + 1) * sizeof(char));
 	if (!join)
 	{
 		if (s1)
